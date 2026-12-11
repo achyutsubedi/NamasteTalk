@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'dashboard_page.dart';
 import 'login_page.dart';
 
 class SignupPage extends StatefulWidget {
@@ -48,9 +47,13 @@ class _SignupPageState extends State<SignupPage> {
       errorMessage = null;
     });
 
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('Account created! Please log in.')),
+    );
+
     Navigator.pushReplacement(
       context,
-      MaterialPageRoute(builder: (context) => const DashboardPage()),
+      MaterialPageRoute(builder: (context) => const LoginPage()),
     );
   }
 

@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
-import 'signup_page.dart';
+import 'onboarding_page.dart';
 
 class SplashScreenPage extends StatefulWidget {
   const SplashScreenPage({super.key});
@@ -19,7 +19,7 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
       if (!mounted) return;
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => const SignupPage()),
+        MaterialPageRoute(builder: (context) => const OnboardingPage()),
       );
     });
   }
